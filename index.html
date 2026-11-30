@@ -1,694 +1,614 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Personal Portfolio</title>
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-    <!-- Custom CSS -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111a2c" />
+    <meta
+      name="description"
+      content="Deyaa Alwardat is a Computer Science graduate and junior Full-Stack .NET Developer in Irbid, Jordan. Explore her projects, skills, and experience."
+    />
+    <meta
+      property="og:title"
+      content="Deyaa Alwardat | Full-Stack .NET Developer"
+    />
+    <meta
+      property="og:description"
+      content="Computer Science graduate building useful web applications with .NET and modern frontend tools."
+    />
+    <meta property="og:type" content="website" />
+    <title>Deyaa Alwardat | Junior Full-Stack .NET Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
     <link rel="stylesheet" href="style.css" />
-</head>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-<body>
-    <!-- ================= NAVBAR ================= -->
+    <!-- Site header and section links -->
+    <header class="site-header">
+      <nav class="nav-wrap" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Deyaa Alwardat home"
+          >Deyaa <span>Alwardat</span><i>.</i></a
+        >
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a class="nav-link active" href="#home" aria-current="location">Home</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#journey">Education &amp; Experience</a>
+          <a class="nav-link" href="#skills">Skills &amp; Tools</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-cta" href="#contact"
+            >Contact <i class="fa-regular fa-paper-plane" aria-hidden="true"></i
+          ></a>
+        </div>
+      </nav>
+    </header>
 
-    <nav class="navbar navbar-expand-lg">
+    <main id="main">
+      <!-- Intro and profile photo -->
+      <section class="hero section-shell" id="home">
+        <div class="hero-photo" aria-hidden="true">
+          <img src="images/Deyaa.jpg" alt="" />
+        </div>
+        <div class="hero-wash"></div>
+        <div class="hero-copy hero-intro">
+          <p class="hero-overline">
+            <span class="availability-dot"></span> COMPUTER SCIENCE GRADUATE
+            <b>·</b> IRBID, JORDAN
+          </p>
+          <h1>
+            <span class="hello">Hello, I’m</span
+            ><span class="name-line name-first">Deyaa</span
+            ><span class="name-line name-highlight name-last">Alwardat</span>
+          </h1>
+          <p class="hero-typed-role">
+            <span>I’m a </span>
+            <span id="typed-role" aria-live="off"
+              >Junior Full-Stack .NET Developer</span
+            >
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+          <p class="hero-role">
+            <span class="graduate-tag">FRESH GRADUATE</span>
+          </p>
+          <p class="hero-description">
+            I build responsive web applications with C#, ASP.NET Core MVC, SQL
+            Server, and modern frontend tools. I enjoy working with a team and
+            turning requirements into useful features.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects"
+              >View my projects
+              <i class="fa-solid fa-arrow-down" aria-hidden="true"></i
+            ></a>
+            <a
+              class="button button-secondary"
+              href="Deyaa_Alwardat_CV_.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Deyaa Alwardat CV PDF"
+              ><i class="fa-regular fa-file-lines" aria-hidden="true"></i> View
+              my CV</a
+            >
+          </div>
+          <div class="hero-socials" aria-label="Social links">
+            <a
+              href="https://github.com/Deyaa-Alwardat"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+            <a
+              href="https://www.linkedin.com/in/deyaa-al-wardat/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a href="mailto:diyaaalwardat259@gmail.com" aria-label="Email"
+              ><i class="fa-regular fa-envelope"></i
+            ></a>
+          </div>
+        </div>
+        <div class="hero-orbit orbit-a" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-b" aria-hidden="true"></div>
+        <div class="hero-chip chip-dotnet">
+          <i class="fa-solid fa-code" aria-hidden="true"></i
+          ><span>C# · ASP.NET Core</span>
+        </div>
+        <div class="hero-chip chip-sql">
+          <i class="fa-solid fa-database" aria-hidden="true"></i
+          ><span>SQL Server</span>
+        </div>
+        <div class="hero-chip chip-angular">
+          <i class="fa-brands fa-angular" aria-hidden="true"></i
+          ><span>Angular</span>
+        </div>
+        <div class="hero-chip chip-html">
+          <i class="fa-brands fa-html5" aria-hidden="true"></i
+          ><span>HTML5</span>
+        </div>
+        <a class="scroll-cue" href="#about"
+          ><span class="scroll-line"></span><span>SCROLL TO EXPLORE</span></a
+        >
+      </section>
 
-        <div class="container">
+      <!-- Short biography and personal details -->
+      <section class="section section-shell about-section" id="about">
+        <div class="about-copy reveal">
+          <p class="section-eyebrow">ABOUT ME</p>
+          <h2>A little <span class="gradient-text">about me</span></h2>
+          <p class="about-lead">
+            I’m a Computer Science graduate from Al al-Bayt University, building my
+            career in Full-Stack Web Development.
+          </p>
+          <p class="about-description">
+            Through my training at Orange Coding Academy and Computec Solutions,
+            I’ve gained hands-on experience with frontend technologies and the
+            .NET ecosystem. I enjoy collaborating with teams, organizing project
+            requirements, and transforming ideas into practical, user-friendly
+            web applications.
+          </p>
+          <a class="text-link" href="#journey"
+            >View education &amp; experience
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+          ></a>
+        </div>
+        <div class="about-facts">
+          <article class="about-fact reveal">
+            <span class="about-fact-icon"
+              ><i class="fa-solid fa-location-dot" aria-hidden="true"></i
+            ></span>
+            <div><small>BASED IN</small><strong>Irbid, Jordan</strong></div>
+          </article>
+          <article class="about-fact reveal">
+            <span class="about-fact-icon"
+              ><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i
+            ></span>
+            <div>
+              <small>DEGREE</small>
+              <strong>Al al-Bayt University</strong>
+              <span class="about-fact-detail">B.Sc. Computer Science · 2026</span>
+            </div>
+          </article>
+          <article class="about-fact reveal">
+            <span class="about-fact-icon"
+              ><i class="fa-solid fa-star" aria-hidden="true"></i
+            ></span>
+            <div>
+              <small>ACADEMIC GRADE</small><strong>Very Good</strong>
+            </div>
+          </article>
+        </div>
+      </section>
 
-            <!-- Logo -->
-            <a class="navbar-brand" href="#home">
-                <img src="images/logo.png" alt="Deyaa Alwardat Logo">
+      <!-- Education and training timeline -->
+      <section class="section section-shell journey-section" id="journey">
+        <div class="section-heading reveal">
+          <p class="section-eyebrow">EDUCATION &amp; EXPERIENCE</p>
+          <h2>My learning <span>journey</span></h2>
+          <p>From current training to my degree and earlier experience.</p>
+        </div>
+        <div class="journey-grid">
+          <div class="timeline reveal">
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"
+                ><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14" /></svg
+              ></span>
+              <div class="timeline-date">
+                SEP 2026 — PRESENT <span>IN PROGRESS</span>
+              </div>
+              <h3>Full-Stack Web Development Trainee</h3>
+              <h4>Orange Coding Academy</h4>
+              <p>
+                Practicing responsive frontend development, Angular and
+                TypeScript, C# and ASP.NET MVC through exercises and
+                collaborative projects.
+              </p>
+              <small
+                >Training accredited by Princess Sumaya University for
+                Technology and delivered in partnership with the Crown Prince
+                Foundation.</small
+              >
+            </article>
+            <article class="timeline-item education-timeline-item">
+              <span class="timeline-dot" aria-hidden="true"
+                ><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="m2 9 10-5 10 5-10 5L2 9Z" />
+                  <path d="M6 11v5c3.7 2.7 8.3 2.7 12 0v-5M22 9v7" /></svg
+              ></span>
+              <div class="timeline-date">2026 · GRADUATED</div>
+              <p class="section-eyebrow timeline-label">EDUCATION</p>
+              <h3>Bachelor’s Degree in Computer Science</h3>
+              <h4>Al al-Bayt University</h4>
+              <p><strong>Graduation year:</strong> 2026</p>
+              <span class="grade-label"
+                ><i class="fa-solid fa-award" aria-hidden="true"></i> Very
+                Good</span
+              >
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"
+                ><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="13" rx="2" />
+                  <path d="M2 21h20M8 9l-2 2 2 2m4 0 2-4" /></svg
+              ></span>
+              <div class="timeline-date">FEB 2026 — JUN 2026</div>
+              <h3>Web Development Trainee</h3>
+              <h4>Computec Solutions (CTS)</h4>
+              <p>
+                Practical training in HTML, CSS, JavaScript, and Bootstrap, with
+                an independently developed Flower Shop website.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical and soft skills -->
+      <section class="section section-shell skills-section" id="skills">
+        <div class="section-heading reveal">
+          <p class="section-eyebrow">SKILLS FROM MY CV</p>
+          <h2>Technical &amp; <span>Soft Skills</span></h2>
+          <p>
+            Technologies and core competencies listed in my CV, organized by
+            category.
+          </p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon"
+                ><i class="fa-solid fa-code" aria-hidden="true"></i></span
+              ><span class="skill-number">01</span>
+            </div>
+            <h3>Programming Languages</h3>
+            <p>Languages used across coursework and web projects.</p>
+            <div class="skill-tags">
+              <span><i class="fa-solid fa-hashtag" aria-hidden="true"></i>C#</span><span><i class="fa-solid fa-plus" aria-hidden="true"></i>C++</span><span><i class="fa-brands fa-python" aria-hidden="true"></i>Python</span><span><i class="fa-brands fa-js" aria-hidden="true"></i>JavaScript</span><span><i class="fa-solid fa-database" aria-hidden="true"></i>SQL</span>
+            </div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon"
+                ><i
+                  class="fa-solid fa-laptop-code"
+                  aria-hidden="true"
+                ></i></span
+              ><span class="skill-number">02</span>
+            </div>
+            <h3>Frontend Development</h3>
+            <p>Responsive web interfaces and component-based development.</p>
+            <div class="skill-tags">
+              <span><i class="fa-brands fa-html5" aria-hidden="true"></i>HTML5</span><span><i class="fa-brands fa-css3-alt" aria-hidden="true"></i>CSS3</span><span><i class="fa-brands fa-bootstrap" aria-hidden="true"></i>Bootstrap 5</span><span><i class="fa-solid fa-code" aria-hidden="true"></i>TypeScript</span><span><i class="fa-brands fa-angular" aria-hidden="true"></i>Angular</span><span><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>Responsive Web Design</span>
+            </div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon"
+                ><i class="fa-solid fa-server" aria-hidden="true"></i></span
+              ><span class="skill-number">03</span>
+            </div>
+            <h3>Backend Development</h3>
+            <p>Server-side web development and data operations.</p>
+            <div class="skill-tags">
+              <span><i class="fa-solid fa-server" aria-hidden="true"></i>ASP.NET Core MVC</span><span><i class="fa-solid fa-diagram-project" aria-hidden="true"></i>Entity Framework Core</span><span><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>CRUD Operations</span>
+            </div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon"
+                ><i class="fa-solid fa-database" aria-hidden="true"></i></span
+              ><span class="skill-number">04</span>
+            </div>
+            <h3>Databases &amp; Data Access</h3>
+            <p>
+              Relational and cloud databases, with Entity Framework approaches.
+            </p>
+            <div class="skill-tags">
+              <span><i class="fa-solid fa-database" aria-hidden="true"></i>Microsoft SQL Server</span><span><i class="fa-solid fa-fire" aria-hidden="true"></i>Firebase Realtime Database</span><span><i class="fa-solid fa-code-branch" aria-hidden="true"></i>EF Core Code First</span><span><i class="fa-solid fa-table-list" aria-hidden="true"></i>EF Core Database First</span>
+            </div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon"
+                ><i
+                  class="fa-solid fa-diagram-project"
+                  aria-hidden="true"
+                ></i></span
+              ><span class="skill-number">05</span>
+            </div>
+            <h3>Development Concepts</h3>
+            <p>Architectures and application concepts from my CV.</p>
+            <div class="skill-tags">
+              <span><i class="fa-solid fa-cubes" aria-hidden="true"></i>OOP</span><span><i class="fa-solid fa-layer-group" aria-hidden="true"></i>MVC Architecture</span><span><i class="fa-solid fa-shield-halved" aria-hidden="true"></i>RBAC</span><span><i class="fa-solid fa-user-lock" aria-hidden="true"></i>Authentication &amp; Authorization</span><span><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>Database Design</span><span><i class="fa-solid fa-list-check" aria-hidden="true"></i>Form Validation</span><span><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Sessions &amp; Cookies</span>
+            </div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon"
+                ><i
+                  class="fa-solid fa-screwdriver-wrench"
+                  aria-hidden="true"
+                ></i></span
+              ><span class="skill-number">06</span>
+            </div>
+            <h3>Tools &amp; Platforms</h3>
+            <p>Development, database, design, and collaboration tools.</p>
+            <div class="skill-tags">
+              <span><i class="fa-brands fa-microsoft" aria-hidden="true"></i>Visual Studio</span><span><i class="fa-brands fa-microsoft" aria-hidden="true"></i>Visual Studio Code</span><span><i class="fa-solid fa-database" aria-hidden="true"></i>SQL Server Management Studio</span><span><i class="fa-solid fa-code-branch" aria-hidden="true"></i>Git</span><span><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</span><span><i class="fa-brands fa-figma" aria-hidden="true"></i>Figma</span><span><i class="fa-brands fa-trello" aria-hidden="true"></i>Trello</span>
+            </div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon"
+                ><i
+                  class="fa-solid fa-people-group"
+                  aria-hidden="true"
+                ></i></span
+              ><span class="skill-number">07</span>
+            </div>
+            <h3>Soft Skills</h3>
+            <p>Core competencies highlighted in my CV.</p>
+            <div class="skill-tags">
+              <span><i class="fa-solid fa-lightbulb" aria-hidden="true"></i>Problem-Solving</span><span><i class="fa-solid fa-chart-line" aria-hidden="true"></i>Analytical Thinking</span><span><i class="fa-solid fa-people-group" aria-hidden="true"></i>Team Collaboration</span><span><i class="fa-solid fa-comments" aria-hidden="true"></i>Communication</span><span><i class="fa-solid fa-book-open" aria-hidden="true"></i>Self-Learning &amp; Research</span><span><i class="fa-solid fa-list-check" aria-hidden="true"></i>Project Coordination</span><span><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Agile &amp; Scrum</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Selected portfolio projects -->
+      <section class="projects-section" id="projects">
+        <div class="section-shell section">
+          <div class="section-heading reveal">
+            <p class="section-eyebrow">SELECTED PROJECTS</p>
+            <h2>Work I’ve <span>built with teams</span></h2>
+            <p>
+              A mix of collaborative and individual work from training and
+              personal projects.
+            </p>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img
+                  src="images/nexus-home.png"
+                  alt="NEXUS workspace and expert platform homepage"
+                  loading="lazy"
+                /><span class="project-image-label"
+                  ><i class="fa-regular fa-image" aria-hidden="true"></i>
+                  PROJECT PREVIEW</span
+                >
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-category"><i class="fa-solid fa-layer-group" aria-hidden="true"></i>MASTERPIECE · NEXUS</span><span class="project-index">01</span>
+                </div>
+                <h3>Workspace &amp; Services Platform</h3>
+                <p>
+                  A platform concept for discovering workspaces, booking desks,
+                  requesting services, and finding local experts.
+                </p>
+                <p class="project-role">
+                  <strong>Project focus:</strong> workspace discovery and
+                  service booking experience.
+                </p>
+                <div class="project-tags">
+                  <span>Workspace discovery</span><span>Desk booking</span
+                  ><span>Service requests</span><span>Expert directory</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/Deyaa-Alwardat/Masterpiece_Orange"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >View on GitHub
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i
+                ></a>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img
+                  src="images/tender-system.png"
+                  alt="MS.WAND sourcing and tender management homepage"
+                  loading="lazy"
+                /><span class="project-image-label"
+                  ><i class="fa-regular fa-image" aria-hidden="true"></i>
+                  PROJECT PREVIEW</span
+                >
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-category"><i class="fa-solid fa-file-signature" aria-hidden="true"></i>SOURCING &amp; TENDER MANAGEMENT</span><span class="project-index">02</span>
+                </div>
+                <h3>MS.WAND</h3>
+                <p>
+                  A role-based procurement workflow covering purchase requests,
+                  tenders, supplier bids, evaluation, approvals, and awards.
+                </p>
+                <p class="project-role">
+                  <strong>My contribution:</strong> responsive layouts, reusable
+                  UI, role-based notifications, clarifications, offer
+                  comparison, and evaluation tracking.
+                </p>
+                <div class="project-tags">
+                  <span>C#</span><span>.NET 10</span
+                  ><span>ASP.NET Core MVC</span><span>EF Core</span
+                  ><span>SQL Server</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/Supply-Tender-Team/Cosmetics-Management-System"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >View team repository
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i
+                ></a>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img
+                  src="images/wanderly-hr-dashboard.png"
+                  alt="Wanderly HR workspace sign-in page from the project"
+                  loading="lazy"
+                /><span class="project-image-label"
+                  ><i class="fa-regular fa-image" aria-hidden="true"></i>
+                  PROJECT PREVIEW</span
+                >
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-category"><i class="fa-solid fa-users" aria-hidden="true"></i>HR MANAGEMENT · TEAM PROJECT</span><span class="project-index">03</span>
+                </div>
+                <h3>Wanderly HR</h3>
+                <p>
+                  An HR workspace for employee information, team tasks, leave
+                  requests, meetings, and feedback.
+                </p>
+                <p class="project-role">
+                  <strong>My role:</strong> Product Owner and Frontend
+                  Developer. Coordinated priorities and built the home, team,
+                  and employee information pages.
+                </p>
+                <div class="project-tags">
+                  <span>HTML</span><span>CSS</span><span>Bootstrap</span
+                  ><span>JavaScript</span><span>JSON</span
+                  ><span>LocalStorage</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/HRmanagementG1/HR_ManagementG1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >View team repository
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i
+                ></a>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img
+                  src="images/flower-shop.png"
+                  alt="Flower Shop storefront homepage"
+                  loading="lazy"
+                /><span class="project-image-label"
+                  ><i class="fa-regular fa-image" aria-hidden="true"></i>
+                  PROJECT PREVIEW</span
+                >
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-category"><i class="fa-solid fa-seedling" aria-hidden="true"></i>INDIVIDUAL PROJECT · COMPUTEC</span><span class="project-index">04</span>
+                </div>
+                <h3>Flower Shop Website</h3>
+                <p>
+                  A responsive storefront with product, order, about, and
+                  contact sections, plus login and registration screens.
+                </p>
+                <p class="project-role">
+                  <strong>Implementation:</strong> built independently during
+                  CTS training, using LocalStorage for browser-based
+                  persistence.
+                </p>
+                <div class="project-tags">
+                  <span>HTML5</span><span>CSS3</span><span>JavaScript ES6</span
+                  ><span>Bootstrap 5</span><span>LocalStorage</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/Deyaa-Alwardat/Flower-Shop-Website"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >View on GitHub
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i
+                ></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Social links and contact details -->
+      <section class="contact-section" id="contact">
+        <div class="contact-backdrop" aria-hidden="true"></div>
+        <div class="section-shell contact-inner reveal">
+          <p class="section-eyebrow">LET’S CONNECT</p>
+          <h2>Let’s <span>Connect</span></h2>
+          <p class="contact-intro">
+            Interested in working together? I’d love to hear from you.
+          </p>
+          <div class="contact-socials" aria-label="Social and contact links">
+            <a href="tel:+962779317221" aria-label="Call Deyaa Alwardat">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
             </a>
-
-            <!-- Mobile Menu -->
-            <input type="checkbox" id="menu-toggle">
-
-            <label for="menu-toggle" class="menu-button">
-                ☰
-            </label>
-
-            <!-- Navigation Links -->
-            <div class="collapse navbar-collapse" id="navbarNav">
-
-                <ul class="navbar-nav ms-auto">
-
-                    <li class="nav-item">
-                        <a class="nav-link active" href="#home">
-                            <i class="fa-solid fa-house"></i>
-                            Home
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#about">
-                            <i class="fa-solid fa-user"></i>
-                            About
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#experience">
-                            <i class="fa-solid fa-briefcase"></i>
-                            Experience
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#qualification">
-                            <i class="fa-solid fa-graduation-cap"></i>
-                            Qualification
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#skills">
-                            <i class="fa-solid fa-code"></i>
-                            Skills
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#projects">
-                            <i class="fa-solid fa-folder-open"></i>
-                            Projects
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#references">
-                            <i class="fa-solid fa-users"></i>
-                            References
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="contact-btn" href="#contact">
-                            <i class="fa-solid fa-paper-plane"></i>
-                            Let's Talk
-                        </a>
-                    </li>
-
-                </ul>
-
-            </div>
-
+            <a href="https://github.com/Deyaa-Alwardat" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/deyaa-al-wardat/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a href="mailto:diyaaalwardat259@gmail.com" aria-label="Send an email">
+              <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="contact-divider" aria-hidden="true"></div>
+          <div class="contact-details">
+            <a href="tel:+962779317221" aria-label="Call +962 7 7931 7221">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              +962 7 7931 7221
+            </a>
+            <a href="mailto:diyaaalwardat259@gmail.com">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              diyaaalwardat259@gmail.com
+            </a>
+            <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Irbid, Jordan</span>
+          </div>
         </div>
-
-    </nav>
-    <!-- ================= HERO ================= -->
-
-    <section id="home" class="hero">
-
-        <div class="hero-container">
-
-            <div class="hero-content">
-
-                <p class="hero-small">Hello, I'm</p>
-
-                <h1>Deyaa Alwardat</h1>
-
-                <h2>Web Developer</h2>
-
-                <p>
-                    Computer Science graduate passionate about
-                    creating modern and responsive websites.
-                </p>
-
-                <div class="hero-buttons">
-
-                    <a href="#projects" class="hero-btn">
-                        <i class="fa-solid fa-folder-open"></i>
-                        View My Projects
-                    </a>
-
-                    <a href="#contact" class="hero-btn">
-                        <i class="fa-solid fa-envelope"></i>
-                        Contact Me
-                    </a>
-
-
-                    <a href="Deyaa-Alwardat-Web-Developer-CV-1.pdf" target="_blank" class="hero-btn">
-                        <i class="fa-solid fa-file-pdf"></i>
-                        View My CV
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <div class="hero-image">
-
-                <img src="images/Deyaa_image.jpeg" alt="Deyaa Alwardat">
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- ================= ABOUT ================= -->
-
-   <section id="about">
-    <div class="about-container">
-
-        <!-- About Me -->
-        <div class="about-content">
-            <h2>About Me</h2>
-
-            <p>
-                I’m Deyaa, a Computer Science graduate and Web Development
-                trainee at Orange Coding Academy.
-            </p>
-
-            <p>
-                I enjoy learning web development, building websites, and
-                working on practical projects. I’m also interested in
-                programming and UI/UX design.
-            </p>
-
-            <p>
-                I’m always looking for opportunities to improve my skills,
-                gain new experience, and grow as a web developer.
-            </p>
-        </div>
-
-        <!-- Personal Information -->
-       <div class="about-form">
-
-    <h3>
-        <i class="fa-solid fa-user"></i>
-        Personal Information
-    </h3>
-
-    <div class="info-item">
-        <span>
-            <i class="fa-solid fa-user"></i>
-            Name
-        </span>
-        <strong>Deyaa Alwardat</strong>
-    </div>
-
-    <div class="info-item">
-        <span>
-            <i class="fa-solid fa-graduation-cap"></i>
-            Degree
-        </span>
-        <strong>Bachelor's in Computer Science</strong>
-    </div>
-
-    <div class="info-item">
-        <span>
-            <i class="fa-solid fa-code"></i>
-            Specialization
-        </span>
-        <strong>Web Development</strong>
-    </div>
-
-    <div class="info-item">
-        <span>
-            <i class="fa-solid fa-heart"></i>
-            Interests
-        </span>
-        <strong>Web Development & UI/UX</strong>
-    </div>
-
-    <div class="info-item">
-        <span>
-            <i class="fa-solid fa-bullseye"></i>
-            Goal
-        </span>
-        <strong>Become a Professional Web Developer</strong>
-    </div>
-
-</div>
-
-    </div>
-</section>
-    <!-- ================= EXPERIENCE ================= -->
-
-    <section id="experience">
-
-        <div class="experience-container">
-
-            <h2>Experience</h2>
-
-            <div class="experience-item">
-                <h3>Web Development Trainee</h3>
-                <h4>Orange Coding Academy</h4>
-                <span>2026 - Present</span>
-
-                <p>
-                    Currently developing my web development skills through
-                    practical training, hands-on projects, and real-world tasks.
-                </p>
-            </div>
-
-            <div class="experience-item">
-                <h3>University Internship</h3>
-                <h4>Company Internship</h4>
-                <span>University Training</span>
-
-                <p>
-                    Completed a university internship and gained experience
-                    in a professional work environment.
-                </p>
-            </div>
-
-            <div class="experience-item">
-                <h3>Self-Learning & Personal Projects</h3>
-                <h4>Online Learning</h4>
-
-                <p>
-                    Continuously improving my skills through online courses,
-                    YouTube tutorials, and hands-on personal projects.
-                </p>
-            </div>
-
-        </div>
-    </section>
-    <!-- ================= qualification ================= -->
-
-    <section id="qualification">
-
-        <div class="qualification-container">
-
-            <h2>Qualification</h2>
-
-            <div class="qualification-list">
-
-                <div class="qualification-item">
-                    <h3>
-                        <i class="fa-solid fa-graduation-cap"></i>
-                        Bachelor's Degree in Computer Science
-                    </h3>
-                    <h4>Al al-Bayt University</h4>
-                </div>
-
-                <div class="qualification-item">
-                    <h3>
-                        <i class="fa-solid fa-laptop-code"></i>
-                        Front-End Web Development
-                    </h3>
-                    <h4>Al Hussein Technical University (HTU)</h4>
-                </div>
-
-                <div class="qualification-item">
-                    <h3>
-                        <i class="fa-solid fa-mobile-screen-button"></i>
-                        Mobile Application Development
-                    </h3>
-                    <h4>DOT Jordan</h4>
-                </div>
-
-                <div class="qualification-item">
-                    <h3>
-                        <i class="fa-solid fa-code"></i>
-                        C++ & Problem Solving
-                    </h3>
-                    <h4>Programming Advices</h4>
-                </div>
-            </div>
-
-        </div>
-
-    </section>
-    <!-- ================= SKILLS ================= -->
-
-   <section id="skills">
-
-    <div class="skills-container">
-
-        <h2>My Skills</h2>
-
-        <div class="skills-content">
-
-            <!-- Technical Skills -->
-            <div class="technical-skills">
-
-                <h3>
-                    <i class="fa-solid fa-code"></i>
-                    Technical Skills
-                </h3>
-
-                <div class="skills-tags">
-                    <span>HTML5</span>
-                    <span>CSS3</span>
-                    <span>JavaScript</span>
-                    <span>Bootstrap</span>
-                    <span>C++</span>
-                    <span>Python</span>
-                    <span>SQL</span>
-                    <span>Git & GitHub</span>
-                </div>
-
-            </div>
-
-            <!-- UI/UX Design -->
-            <div class="UI_Ux_design">
-
-                <h3>
-                    <i class="fa-solid fa-pen-ruler"></i>
-                    UI/UX Design
-                </h3>
-
-                <div class="skills-tags">
-                    <span>Figma</span>
-                    <span>Wireframing</span>
-                    <span>Mockup</span>
-                    <span>Prototyping</span>
-                </div>
-
-            </div>
-
-            <!-- Soft Skills -->
-            <div class="soft-skills">
-
-                <h3>
-                    <i class="fa-solid fa-user-group"></i>
-                    Soft Skills
-                </h3>
-
-                <div class="skills-tags">
-                    <span>Problem Solving</span>
-                    <span>Creativity</span>
-                    <span>Communication</span>
-                    <span>Teamwork</span>
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-    <!-- ================= PROJECTS ================= -->
-
-    <section id="projects">
-
-        <div class="projects-container">
-
-            <h2>Projects</h2>
-
-            <div class="projects-content">
-
-                <!-- Personal Portfolio -->
-                <div class="project-item">
-
-                    <img src="images/portfolio.png" alt="Personal Portfolio">
-
-                    <h3>
-                        Personal Portfolio
-                    </h3>
-
-                    <p>
-                        A responsive personal portfolio website
-                        showcasing my skills, qualifications,
-                        experience, and projects.
-                    </p>
-
-                    <span>
-                        HTML5 • CSS3 • Responsive Design
-                    </span>
-
-                    <br>
-
-                    <a href="" target="_blank">
-                        <i class="fa-brands fa-github"></i>
-                        View on GitHub
-                    </a>
-
-                </div>
-                <!-- Smart Booking Platform -->
-                <div class="project-item">
-
-                    <img src="images/smart-booking.png" alt="Smart Booking Platform">
-
-                    <h3>
-                        Smart Booking Platform
-                    </h3>
-
-                    <p>
-                        A smart web platform for booking local services
-                        in Jordan. The platform helps users discover,
-                        search, and book services through a simple
-                        and responsive interface.
-                    </p>
-
-                    <span>
-                        HTML5 • CSS3 • JavaScript • Bootstrap
-                    </span>
-
-                </div>
-                <!-- Flower Shop Website -->
-                <div class="project-item">
-
-                    <img src="images/Flower_shop.png" alt="Flower Shop Website">
-
-                    <h3>
-                        Flower Shop Website
-                    </h3>
-
-                    <p>
-                        A modern and responsive flower shop website
-                        with user authentication, orders, contact form,
-                        and interactive features.
-                    </p>
-
-                    <span>
-                        HTML5 • CSS3 • JavaScript • Bootstrap
-                    </span>
-
-                    <br>
-
-                    <a href="https://github.com/Deyaa-Alwardat/Flower-Shop-Website"  target="_blank">
-
-                        <i class="fa-brands fa-github"></i>
-                        View on GitHub
-
-                    </a>
-
-                </div>
-
-
-                <!-- Coffee Bliss -->
-                <div class="project-item">
-
-                    <img src="images/Coffee_Bliss.png" alt="Coffee Bliss">
-
-                    <h3>
-                        Coffee Bliss
-                    </h3>
-
-                    <p>
-                        A stylish and responsive virtual cafe website
-                        with product cards, offers, hover animations,
-                        and a contact form.
-                    </p>
-
-                    <span>
-                        HTML5 • CSS3 • Bootstrap
-                    </span>
-
-                    <br>
-
-                    <a href="https://github.com/Deyaa-Alwardat/Coffee-Bliss-website" target="_blank">
-
-                        <i class="fa-brands fa-github"></i>
-                        View on GitHub
-
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-    <!-- ================= REFERENCES ================= -->
-
-    <section id="references">
-
-        <div class="references-container">
-
-            <h2>References</h2>
-
-            <div class="references-content">
-
-                <!-- Academy Manager -->
-                <div class="reference-item">
-
-                    <h3>
-                        <i class="fa-solid fa-user-tie"></i>
-                        Mohammed Frehat
-                    </h3>
-
-                    <h4>
-                        Academy Manager - Orange Coding Academy
-                    </h4>
-
-                    <p>
-                        Academy Manager at Orange Coding Academy.
-                    </p>
-                    <p>
-                        <i class="fa-solid fa-envelope"></i>
-                        Email:
-                        <a href="mailto:gt.mfre7at@yahoo.com">
-                            gt.mfre7at@yahoo.com
-                        </a>
-                    </p>
-
-                    <a href="https://www.linkedin.com/in/mohammed-frehat-9222402b" target="_blank">
-
-                        <i class="fa-brands fa-linkedin"></i>
-                        View LinkedIn
-
-                    </a>
-
-                </div>
-
-
-                <!-- Trainer -->
-                <div class="reference-item">
-
-                    <h3>
-                        <i class="fa-solid fa-chalkboard-user"></i>
-                        Anfal Dherat
-                    </h3>
-
-                    <h4>
-                        Trainer - Orange Coding Academy
-                    </h4>
-
-                    <p>
-                        Trainer and mentor at Orange Coding Academy.
-                    </p>
-
-                    <p>
-                        <i class="fa-solid fa-envelope"></i>
-                        Email:
-                        <a href="mailto:gt.anfal.daharat@orange.com">
-                            gt.anfal.daharat@orange.com
-                        </a>
-                    </p>
-
-                    <a href="https://www.linkedin.com/in/anfal-dherat/" target="_blank">
-
-                        <i class="fa-brands fa-linkedin"></i>
-                        View LinkedIn
-
-                    </a>
-
-                </div>
-                <!-- Trainer -->
-                <div class="reference-item">
-
-                    <h3>
-                        <i class="fa-solid fa-chalkboard-user"></i>
-                        Batool Al-Dalki
-                    </h3>
-
-                    <h4>
-                        Trainer - Orange Coding Academy
-                    </h4>
-
-                    <p>
-                        Trainer and mentor at Orange Coding Academy.
-                    </p>
-
-                    <p>
-                        <i class="fa-solid fa-envelope"></i>
-                        Email:
-                        <a href="mailto:gt.batool.aldalki@orange.com">
-                            gt.batool.aldalki@orange.com
-                        </a>
-                    </p>
-
-                    <a href="https://www.linkedin.com/in/batool-walid-b33894228?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
-                        target="_blank">
-
-                        <i class="fa-brands fa-linkedin"></i>
-                        View LinkedIn
-
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= FOOTER ================= -->
-<footer class="footer" id="contact">
-
-    <div class="container">
-
-        <!-- Logo + Name -->
-        <div class="footer-brand">
-
-            <img src="images/logo.png"
-                 alt="Deyaa Alwardat Logo"
-                 class="footer-logo">
-
-            <h3>Deyaa Alwardat</h3>
-
-        </div>
-
-        <!-- Footer Content -->
-        <div class="footer-content">
-
-            <h2>Let's Connect</h2>
-
-            <p>
-                Feel free to contact me for internship,
-                job opportunities, or freelance projects.
-            </p>
-
-            <div class="footer-buttons">
-
-                <a href="mailto:diyaaalwardat259@gmail.com"
-                   class="contact-footer-btn">
-                    <i class="fa-solid fa-envelope"></i>
-                    Email
-                </a>
-
-                <a href="https://www.linkedin.com/in/deyaa-al-wardat/"
-                   target="_blank"
-                   class="contact-footer-btn">
-                    <i class="fa-brands fa-linkedin"></i>
-                    LinkedIn
-                </a>
-
-                <a href="https://github.com/Deyaa-Alwardat"
-                   target="_blank"
-                   class="contact-footer-btn">
-                    <i class="fa-brands fa-github"></i>
-                    GitHub
-                </a>
-
-            </div>
-
-            <hr>
-
-            <p class="copyright">
-                &copy; 2026 Deyaa Alwardat.
-            </p>
-
-        </div>
-
-    </div>
-
-</footer>
-</body>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <a class="footer-brand" href="#home">Deyaa Alwardat<span>.</span></a>
+      <p>© <span id="year">2026</span> Deyaa Alwardat</p>
+      <a class="back-top" href="#home"
+        >Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i
+      ></a>
+    </footer>
+    <div class="pointer-aura" aria-hidden="true"></div>
+    <script src="script.js"></script>
+  </body>
 </html>
