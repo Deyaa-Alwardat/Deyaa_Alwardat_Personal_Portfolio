@@ -2301,6 +2301,16 @@ h1 {
   padding-top: 17px;
   font-size: 14px;
 }
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-top: auto;
+  padding-top: 16px;
+}
+.project-links .project-link {
+  padding-top: 0;
+}
 .project-link i {
   transition: transform 0.24s ease;
 }
